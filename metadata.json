@@ -1,0 +1,6 @@
+{
+  "name": "Memory Match",
+  "description": "A vibrant memory card matching game with three difficulty levels, smooth 3D card flip animations, synthesized sound effects, and local best score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
